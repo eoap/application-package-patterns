@@ -1149,9 +1149,9 @@ transpiler-mate-api==1.0.1 \
     # via
     #   cwl2oci
     #   transpiler-mate-runtime
-transpiler-mate-runtime==1.3.1 \
-    --hash=sha256:55b49ba2c1e198184a03ac22f02497ac5eec7b8338663c7e7eb9203914d3dbc0 \
-    --hash=sha256:7b0742eafff572ca6bfbf19f6d54f4e6e093e54e241d865665fbcb28e0416ac2
+transpiler-mate-runtime==1.4.0 \
+    --hash=sha256:1991d3046b59a261b54d921cdc9df4926e957ac9422c6cecbc73d8d1e7a57fbf \
+    --hash=sha256:b2f9ae5fc9ab840c431a7d7472497308a59752db02e930f6519048f4a2c6ed68
     # via -r requirements-oci.in
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
