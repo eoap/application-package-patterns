@@ -237,9 +237,9 @@ cwl-utils==0.45 \
     #   cwl-loader
     #   cwltool
     #   transpiler-mate-api
-cwl2oci==0.1.1 \
-    --hash=sha256:0f888f87560efb823e5c9be44120b6be75f558a72eb6c54e8032158a9259f323 \
-    --hash=sha256:4e9bab60a5c1927e57c85f921a67b400e430c43aa51c5556cc0a3637516ff363
+cwl2oci==0.2.0 \
+    --hash=sha256:194954d5195e9dd55383df1bb731b788d918b6e9a1fcd22100fa770b823ee4f2 \
+    --hash=sha256:1e25004787326793b7ec70c700fa6dc35ccfc39b8675d7516f5b251f8a3e7763
     # via -r requirements-oci.in
 cwltool==3.2.20260720092025 \
     --hash=sha256:042d37c73cd4e85adb7f55ebb770f87944b2e72d54432437234ffff6be9abb39 \
@@ -1143,9 +1143,9 @@ spython==0.3.14 \
     --hash=sha256:72968583e498bc2a51f9acd0ed6bc0d7d1f7ccd491feaba5e2f7d944bc51da3a \
     --hash=sha256:8ad53ef034395cfa2d8a710cc1c3638e4475e5bbc6a2842d317db8013c2e4188
     # via cwltool
-transpiler-mate-api==1.0.1 \
-    --hash=sha256:257e0ce2e34660146c4807c4714adb7c46552dc902342e30e3a4150c757227b9 \
-    --hash=sha256:9f222c09fe8e36d81c3c7870ecd5398bf2dcbcea77a92be2ffbef1344d5163b1
+transpiler-mate-api==1.1.0 \
+    --hash=sha256:88eee53a4715fea879388a504d76f8f31b729a8b8138f9810e5af5c5a70a19b8 \
+    --hash=sha256:eddf20ac0c8cdfbee290017959b9946b124284246d72da89c50a78d84cd6c40f
     # via
     #   cwl2oci
     #   transpiler-mate-runtime
